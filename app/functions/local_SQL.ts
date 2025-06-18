@@ -19,6 +19,10 @@ export class LocalSQL {
         }
         return database;
     }
+    public async CreateGame(name,GameSystem,Size,players,UserID){
+        await this.db.runAsync("INSERT INTO Games (GameName,Players,GameSystem_ID,Size,User_ID) VALUES (?,?,?,?);",[name,players,GameSystem,Size,UserID]);
+        return true;
+    }
     public async DropTables(){
         await this.db.execAsync(`
           drop table if EXISTS Users;
