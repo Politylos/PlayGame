@@ -1,5 +1,5 @@
 import * as React from "react";
-import {Button, Dimensions, Text, View} from "react-native";
+import {Button, Dimensions, ScrollView, Text, View} from "react-native";
 import { useSharedValue } from "react-native-reanimated";
 import Carousel, {
     ICarouselInstance,
@@ -9,6 +9,7 @@ import {useState} from "react";
 import {router} from "expo-router";
 import ListElementCard from "./Components/ListElementCard";
 import ListHeadingMainPage from "./Components/ListHeadingMainPage";
+import CarouselContainer from "./Components/CarouselContainer";
 
 
 const width = Dimensions.get("window").width;
@@ -164,7 +165,16 @@ function App() {
 
 
         </View>
-    );*/return (GamesCaroudel([{"GameName":"game 1","Players":[12,1],},{"GameName":"game 3","Players":[12,1],},{"GameName":"game 2","Players":[12,1],}]));
+    );*/return (
+        <ScrollView>
+            <CarouselContainer Elements={[{"GameName":"game 1","Players":[12,1],},{"GameName":"game 3","Players":[12,1],},{"GameName":"game 2","Players":[12,1],}]} />
+            <View>
+                <ListHeadingMainPage></ListHeadingMainPage>
+                <View>
+                    <ListElementCard></ListElementCard>
+                </View>
+            </View>
+        </ScrollView>);
 }
 
 export default App;

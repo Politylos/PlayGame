@@ -252,3 +252,104 @@ export const Style_Accordion = StyleSheet.create({
         fontWeight: 700
     }
 })
+export const styles_ListElementCard = StyleSheet.create({
+    listOverviewContainer: {
+        position: "relative",
+        flexShrink: 0,
+        width: 353,
+        backgroundColor: "rgba(241, 238, 255, 1)",
+        display: "flex",
+        alignItems: "flex-start",
+        justifyContent: "space-between",
+        columnGap: 10,
+        padding: 15,
+        borderRadius: 15
+    },
+    nameandType: {
+        position: "relative",
+        flexShrink: 0,
+        width: 133,
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "flex-start",
+        rowGap: 5
+    },
+    boppysBops: {
+        position: "relative",
+        alignSelf: "stretch",
+        flexShrink: 0,
+        textAlign: "left",
+        color: "rgba(35, 32, 48, 1)",
+        fontFamily: "Hanken Grotesk",
+        fontSize: 18,
+        fontWeight: 700
+    },
+    frame21: {
+        position: "relative",
+        alignSelf: "stretch",
+        flexShrink: 0,
+        display: "flex",
+        alignItems: "center",
+        columnGap: 5
+    },
+    frame22: {
+        position: "relative",
+        flexShrink: 0,
+        display: "flex",
+        alignItems: "center",
+        columnGap: -6
+    },
+    sword: {
+        position: "relative",
+        flexShrink: 0,
+        textAlign: "left",
+        color: "rgba(35, 32, 48, 1)",
+        fontFamily: "Font Awesome 6 Pro",
+        fontSize: 14,
+        fontWeight: 900
+    },
+    _sword: {
+        position: "relative",
+        flexShrink: 0,
+        textAlign: "left",
+        color: "rgba(35, 32, 48, 1)",
+        fontFamily: "Font Awesome 6 Pro",
+        fontSize: 14,
+        fontWeight: 300
+    },
+    faction: {
+        position: "relative",
+        flexShrink: 0,
+        width: 113,
+        textAlign: "left",
+        color: "rgba(35, 32, 48, 1)",
+        fontFamily: "Hanken Grotesk",
+        fontSize: 14,
+        fontWeight: 400
+    },
+    frame42: {
+        position: "relative",
+        flexShrink: 0,
+        display: "flex",
+        alignItems: "center",
+        columnGap: 5
+    },
+    ballpile: {
+        position: "relative",
+        flexShrink: 0,
+        textAlign: "center",
+        color: "rgba(0, 0, 0, 1)",
+        fontFamily: "Font Awesome 6 Pro",
+        fontSize: 14,
+        fontWeight: 900
+    },
+    _240: {
+        position: "relative",
+        flexShrink: 0,
+        textAlign: "center",
+        color: "rgba(35, 32, 48, 1)",
+        fontFamily: "Hanken Grotesk",
+        fontSize: 14,
+        fontWeight: 700
+    }
+});

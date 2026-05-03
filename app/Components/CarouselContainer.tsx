@@ -5,6 +5,8 @@ import {width} from "@fortawesome/free-solid-svg-icons/fa0";
 import {router} from "expo-router";
 import CarouselElement from "./CarouselElement";
 import * as React from "react";
+import CarouselContainerElement from "./CarouselElement";
+import {Text} from 'react-native'
 
 const CarouselContainer = (props) =>{
     let StartNew = [{"GameName":"Warhammer 40k","Players":null,"location":"/Create"}]
@@ -39,13 +41,8 @@ const CarouselContainer = (props) =>{
                 }}
                 onProgressChange={progress}
                 renderItem={({index}) => (
-                <CarouselElement GameName={StartNew[index]["GameName"]} Players={StartNew[index]["Players"]}/>
+                <CarouselContainerElement GameName={StartNew[index]["GameName"]} Players={StartNew[index]["Players"]}/>
                 )}/>
-
-            <Button
-                color={"black"}
-                title="A Button"
-                onPress={() => router.navigate("/GameCreate")}/>
         </View>
     );
 }
